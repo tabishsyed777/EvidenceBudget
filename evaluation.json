@@ -1,0 +1,161 @@
+[
+  {
+    "overrides": {},
+    "relevant": [
+      "meter",
+      "valve"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "power"
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "water"
+      ]
+    },
+    "relevant": [
+      "valve"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "Power"
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "pwer"
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "electricity"
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "wat"
+      ]
+    },
+    "relevant": [
+      "valve"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "watr"
+      ]
+    },
+    "relevant": [
+      "valve"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        " WATER "
+      ]
+    },
+    "relevant": [
+      "valve"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "Powr"
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "ELECTRICITY"
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "powe"
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "water"
+      ]
+    },
+    "relevant": [
+      "valve"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        " electricITY "
+      ]
+    },
+    "relevant": [
+      "meter"
+    ]
+  },
+  {
+    "overrides": {
+      "facts": [
+        "gas"
+      ]
+    },
+    "relevant": []
+  },
+  {
+    "overrides": {
+      "budget": 0
+    },
+    "relevant": []
+  },
+  {
+    "overrides": {
+      "facts": [
+        "p"
+      ]
+    },
+    "relevant": []
+  }
+]

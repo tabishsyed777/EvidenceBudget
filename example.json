@@ -1,0 +1,24 @@
+[
+  {
+    "id": "ops",
+    "text": "Power is on. Water is off.",
+    "claims": {
+      "power": "on",
+      "water": "off"
+    }
+  },
+  {
+    "id": "meter",
+    "text": "Power on.",
+    "claims": {
+      "power": "on"
+    }
+  },
+  {
+    "id": "valve",
+    "text": "Water off.",
+    "claims": {
+      "water": "off"
+    }
+  }
+]

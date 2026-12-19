@@ -36,3 +36,18 @@ python3 evaluate.py
 ```
 
 The [tests](tests/test_engine.py) compare the selector with exhaustive enumeration on 50 seeded cases. The [evaluation cases](evaluation.json) exercise retrieval and abstention on the bundled synthetic corpus. Both commands use only the Python standard library.
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["EvidenceBudget"]
+    root --> n0["tests/ (3 files): Automated tests"]
+    root --> n1["app.py: Application entrypoint"]
+    root --> n2["engine.py: Python source module"]
+    root --> n3["evaluate.py: Python source module"]
+    root --> n4["evaluation.json: Structured JSON data / confi"]
+    root --> n5["example.json: Structured JSON data / confi"]
+```
